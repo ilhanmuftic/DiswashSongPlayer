@@ -48,7 +48,7 @@ This project uses an **ESP32** and an **ultrasonic distance sensor (HC-SR04)** t
 3. Run the listener:
 
    ```bash
-   python mqtt_listener.py
+   python play_music.py
    ```
 
 ---
